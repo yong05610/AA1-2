@@ -1,0 +1,23 @@
+{
+  "name": "aa1-2",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test src/lib/*.test.js",
+    "test:rules": "node --test tests/firestore.rules.test.js"
+  },
+  "dependencies": {
+    "firebase": "^13.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.10.0"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "playwright": "^1.66.1",
+    "vite": "^7.2.0"
+  }
+}

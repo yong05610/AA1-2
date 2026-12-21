@@ -1,0 +1,14 @@
+.git/
+.vercel/
+.env*
+node_modules/
+dist/
+.local-tools/
+docs/
+tests/
+templates/
+prompts/
+*.md
+firebase.json
+firestore.rules
+*-debug.log
